@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Download Task Manager App</title>
+	<link rel="icon" href="https://img.icons8.com/?size=100&id=Wo2fxhUTwDhv&format=png&color=000000" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="bg-glow"></div>
+
+  <main class="container">
+    <div class="card">
+      <div class="logo">
+        <div class="logo-icon">↡</div>
+      </div>
+
+      <h1 class="title">
+      حمل تطبيق ادارة المهام | <span>Download Task Manager App</span>
+      </h1>
+
+      <div class="btns">
+        <a class="btn ar" href="./Task manager.apk" download>
+          <span class="icon">⬇</span>
+          <span>تحميل التطبيق</span>
+        </a>
+
+        <a class="btn en" href="./Task manager.apk" download>
+          <span class="icon">⬇</span>
+          <span>Download App</span>
+        </a>
+      </div>
+
+      <div class="line"></div>
+
+      <footer class="footer">
+        <span>جميع الحقوق محفوظة لدى</span>
+        <span class="qovox">QOVOX</span>
+        <span class="team">Team</span>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    const buttons = document.querySelectorAll(".btn");
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        btn.classList.add("clicked");
+        setTimeout(() => btn.classList.remove("clicked"), 350);
+      });
+    });
+  </script>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:"Cairo", sans-serif;
+    }
+
+    body{
+      min-height:100vh;
+      background:#07070b;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:18px;
+      overflow:hidden;
+      color:#fff;
+    }
+
+    .bg-glow{
+      position:fixed;
+      inset:0;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(255,0,80,0.22), transparent 45%),
+        radial-gradient(circle at 80% 30%, rgba(0,150,255,0.18), transparent 45%),
+        radial-gradient(circle at 50% 85%, rgba(255,0,80,0.15), transparent 55%);
+      filter:blur(10px);
+      z-index:-2;
+    }
+
+    .container{
+      width:100%;
+      max-width:780px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+
+    .card{
+      width:100%;
+      background:rgba(15, 15, 22, 0.85);
+      border:1px solid rgba(255,255,255,0.08);
+      border-radius:22px;
+      padding:34px 22px;
+      text-align:center;
+      box-shadow:0 0 35px rgba(0,0,0,0.6);
+      backdrop-filter:blur(10px);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .card::before{
+      content:"";
+      position:absolute;
+      top:-120px;
+      left:-120px;
+      width:240px;
+      height:240px;
+      background:linear-gradient(135deg, rgba(255,0,80,0.35), rgba(0,170,255,0.25));
+      filter:blur(25px);
+      border-radius:50%;
+      z-index:-1;
+    }
+
+    .card::after{
+      content:"";
+      position:absolute;
+      bottom:-120px;
+      right:-120px;
+      width:240px;
+      height:240px;
+      background:linear-gradient(135deg, rgba(0,170,255,0.22), rgba(255,0,80,0.22));
+      filter:blur(25px);
+      border-radius:50%;
+      z-index:-1;
+    }
+
+    .logo{
+      display:flex;
+      justify-content:center;
+      margin-bottom:18px;
+    }
+
+    .logo-icon{
+      width:72px;
+      height:72px;
+      border-radius:18px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:32px;
+      font-weight:800;
+      background:linear-gradient(135deg, rgba(255,0,80,0.9), rgba(0,170,255,0.8));
+      box-shadow:0 0 20px rgba(255,0,80,0.25);
+      border:1px solid rgba(255,255,255,0.15);
+    }
+
+    .title{
+      font-size:22px;
+      line-height:1.8;
+      font-weight:800;
+      margin-bottom:24px;
+      color:#ffffff;
+      letter-spacing:0.2px;
+    }
+
+    .title span{
+      font-weight:700;
+      opacity:0.9;
+    }
+
+    .btns{
+      display:flex;
+      gap:14px;
+      justify-content:center;
+      flex-wrap:wrap;
+      margin-top:18px;
+    }
+
+    .btn{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      text-decoration:none;
+      padding:14px 20px;
+      border-radius:14px;
+      font-size:16px;
+      font-weight:800;
+      border:1px solid rgba(255,255,255,0.10);
+      transition:0.25s ease;
+      min-width:220px;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .btn .icon{
+      font-size:18px;
+      transform:translateY(-1px);
+    }
+
+    .btn.ar{
+      background:linear-gradient(135deg, rgba(255,0,80,0.85), rgba(255,0,80,0.55));
+      color:#fff;
+      box-shadow:0 0 20px rgba(255,0,80,0.18);
+    }
+
+    .btn.en{
+      background:linear-gradient(135deg, rgba(0,170,255,0.85), rgba(0,170,255,0.55));
+      color:#fff;
+      box-shadow:0 0 20px rgba(0,170,255,0.18);
+      direction:ltr;
+    }
+
+    .btn:hover{
+      transform:translateY(-4px);
+      filter:brightness(1.08);
+      border:1px solid rgba(255,255,255,0.22);
+    }
+
+    .btn:active{
+      transform:scale(0.97);
+    }
+
+    .btn.clicked{
+      animation:pop 0.35s ease;
+    }
+
+    @keyframes pop{
+      0%{transform:scale(1)}
+      50%{transform:scale(0.96)}
+      100%{transform:scale(1)}
+    }
+
+    .line{
+      width:100%;
+      height:1px;
+      background:linear-gradient(to right, transparent, rgba(255,255,255,0.15), transparent);
+      margin:28px 0 18px;
+    }
+
+    .footer{
+      font-size:14px;
+      font-weight:700;
+      opacity:0.95;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      gap:6px;
+      flex-wrap:wrap;
+      letter-spacing:0.2px;
+    }
+
+    .footer .qovox{
+      color:#ff004f;
+      font-weight:900;
+    }
+
+    .footer .team{
+      color:#ffffff;
+      font-weight:900;
+    }
+
+    @media (max-width:520px){
+      .title{
+        font-size:18px;
+      }
+
+      .btn{
+        width:100%;
+        min-width:unset;
+      }
+
+      .card{
+        padding:28px 16px;
+      }
+
+      .logo-icon{
+        width:64px;
+        height:64px;
+        font-size:28px;
+      }
+    }
+  </style>
+
+</body>
+</html>
